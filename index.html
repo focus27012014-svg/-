@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santa Christmas Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🎄 Santa Christmas Delivery 🎅</h1>
+    <p>ช่วยซานต้าส่งของขวัญให้เด็ก ๆ ทั่วหมู่บ้าน!</p>
+
+    <div class="info">
+        <span>🎁 ของขวัญ: <b id="score">0</b>/10</span>
+        <span>⏰ เวลา: <b id="time">90</b></span>
+    </div>
+
+    <div class="game-container">
+        <canvas id="gameCanvas" width="850" height="450"></canvas>
+    </div>
+
+    <div class="controls">
+        <p>⬅️ ➡️ เคลื่อนที่ | SPACE กระโดด</p>
+        <button onclick="startGame()">เริ่มเกมใหม่ 🎅</button>
+    </div>
+
+    <h2 id="message">Merry Christmas! 🎄</h2>
+
+    <script src="script.js"></script>
+</body>
+</html>
